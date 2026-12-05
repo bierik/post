@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+html {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-image: url("~/assets/images/background.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #302F33;
+}
