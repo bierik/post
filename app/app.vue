@@ -1,5 +1,5 @@
 <template>
-  <div class="perspective-[1000px]">
+  <div class="perspective-[1000px] cursor-pointer">
     <div
       :class="{ 'rotate-y-180': flipped }"
       class="wrapper relative transition-transform duration-600 transform-3d"
@@ -7,6 +7,7 @@
     >
       <div
         class="front absolute inset-0 backface-hidden translate-z-px bg-contain"
+        title="Klicken zum Umdrehen"
       />
       <div class="absolute inset-0 rotate-y-180 transform-3d">
         <div class="absolute inset-0 backface-hidden" />
@@ -14,6 +15,7 @@
         <div
           :class="{ 'rotate-x-180': topFlipped }"
           class="absolute inset-0 origin-top transition-transform duration-600 transform-3d"
+          title="Klicken zum Öffnen"
           @click.stop="toggleTop()"
         >
           <div
@@ -31,102 +33,116 @@
     class="letter absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 bg-contain outline-0 rounded-2xl"
   >
     <div class="top-row absolute flex inset-x-0">
-      <div class="card-1 w-1/3">
+      <div class="card-1 w-1/3 cursor-pointer">
         <Flipper>
           <template #front>
             <div class="card card-1-front size-full bg-contain bg-no-repeat" />
           </template>
           <template #back>
             <div class="card card-1-back size-full bg-contain bg-no-repeat p-6">
-              Mich reizt die Kombination aus vielseitigen Aufgaben, einem
-              eingespielten Team mit teilweise langjährigen Mitarbeitenden und
-              der geteilten Führung. Von Aline habe ich gehört, dass die Führung
-              durchaus fordernd, gleichzeitig aber auch fair ist. Das entspricht
-              meinem Verständnis einer guten Zusammenarbeit und Führung.
+              <div class="overflow-y-auto size-full hyphens-auto text-sm">
+                Mich reizt die Kombination aus vielseitigen Aufgaben, einem
+                eingespielten Team mit teilweise langjährigen Mitarbeitenden und
+                der geteilten Führung. Von Aline habe ich gehört, dass die
+                Führung durchaus fordernd, gleichzeitig aber auch fair ist. Das
+                entspricht meinem Verständnis einer guten Zusammenarbeit und
+                Führung.
+              </div>
             </div>
           </template>
         </Flipper>
       </div>
-      <div class="card card-2 w-1/3">
+      <div class="card card-2 w-1/3 cursor-pointer">
         <Flipper>
           <template #front>
             <div class="card card-2-front size-full bg-contain bg-no-repeat" />
           </template>
           <template #back>
             <div class="card card-2-back size-full bg-contain bg-no-repeat p-6">
-              Ich finde es spannend, dass die Stelle nicht nur die Möglichkeit
-              bietet, mich fachlich weiterzuentwickeln, beispielsweise durch
-              eine passende Weiterbildung, sondern auch Verantwortung zu
-              übernehmen und allenfalls einen Service eigenständig zu betreuen.
+              <div class="overflow-y-auto size-full hyphens-auto text-sm">
+                Ich finde es spannend, dass die Stelle nicht nur die Möglichkeit
+                bietet, mich fachlich weiterzuentwickeln, beispielsweise durch
+                eine passende Weiterbildung, sondern auch Verantwortung zu
+                übernehmen und allenfalls einen Service eigenständig zu
+                betreuen.
+              </div>
             </div>
           </template>
         </Flipper>
       </div>
-      <div class="card card-3 w-1/3">
+      <div class="card card-3 w-1/3 cursor-pointer">
         <Flipper>
           <template #front>
             <div class="card card-3-front size-full bg-contain bg-no-repeat" />
           </template>
           <template #back>
             <div class="card card-3-back size-full bg-contain bg-no-repeat p-6">
-              Das Tätigkeitsgebiet ist eines, mit dem ich auch privat
-              regelmässig in Berührung komme und dessen Angebote ich selbst
-              nutze und schätze. Dadurch kann ich mich gut mit der Aufgabe
-              identifizieren. Wie bereits in meinem Motivationsschreiben
-              erwähnt, würde es mich zudem reizen, eigene Ideen und Inputs zur
-              Weiterentwicklung einzubringen.
+              <div class="overflow-y-auto size-full hyphens-auto text-sm">
+                Das Tätigkeitsgebiet ist eines, mit dem ich auch privat
+                regelmässig in Berührung komme und dessen Angebote ich selbst
+                nutze und schätze. Dadurch kann ich mich gut mit der Aufgabe
+                identifizieren. Wie bereits in meinem Motivationsschreiben
+                erwähnt, würde es mich zudem reizen, eigene Ideen und Inputs zur
+                Weiterentwicklung einzubringen.
+              </div>
             </div>
           </template>
         </Flipper>
       </div>
     </div>
     <div class="bottom-row absolute flex inset-x-0">
-      <div class="card card-4 w-1/3">
+      <div class="card card-4 w-1/3 cursor-pointer">
         <Flipper>
           <template #front>
             <div class="card card-4-front size-full bg-contain bg-no-repeat" />
           </template>
           <template #back>
             <div class="card card-4-back size-full bg-contain bg-no-repeat p-6">
-              Ich bin von Natur aus ein eher kritischer Mensch und hinterfrage
-              Dinge gerne. Dabei ist es mir wichtig, den eigentlichen
-              Bedürfnissen auf den Grund zu gehen und nicht einfach
-              Anforderungen ungeprüft an das Entwicklerteam weiterzugeben. Ich
-              denke, genau diese Haltung ist für einen Business Analysten
-              wichtig.
+              <div class="overflow-y-auto size-full hyphens-auto text-sm">
+                Ich bin von Natur aus ein eher kritischer Mensch und hinterfrage
+                Dinge gerne. Dabei ist es mir wichtig, den eigentlichen
+                Bedürfnissen auf den Grund zu gehen und nicht einfach
+                Anforderungen ungeprüft an das Entwicklerteam weiterzugeben. Ich
+                denke, genau diese Haltung ist für einen Business Analysten
+                wichtig.
+              </div>
             </div>
           </template>
         </Flipper>
       </div>
-      <div class="card card-5 w-1/3">
+      <div class="card card-5 w-1/3 cursor-pointer">
         <Flipper>
           <template #front>
             <div class="card card-5-front size-full bg-contain bg-no-repeat" />
           </template>
           <template #back>
             <div class="card card-5-back size-full bg-contain bg-no-repeat p-6">
-              Durch meine bisherigen Tätigkeiten konnte ich sowohl in kleineren
-              als auch in grösseren Unternehmen Erfahrungen sammeln. Ich kenne
-              dadurch die Vorteile eines grossen Unternehmens, bin mir aber auch
-              der Herausforderungen bewusst. Diese unterschiedlichen
-              Perspektiven helfen mir, Zusammenhänge zu erkennen und
-              Anforderungen pragmatisch einzuordnen.
+              <div class="overflow-y-auto size-full hyphens-auto text-sm">
+                Durch meine bisherigen Tätigkeiten konnte ich sowohl in
+                kleineren als auch in grösseren Unternehmen Erfahrungen sammeln.
+                Ich kenne dadurch die Vorteile eines grossen Unternehmens, bin
+                mir aber auch der Herausforderungen bewusst. Diese
+                unterschiedlichen Perspektiven helfen mir, Zusammenhänge zu
+                erkennen und Anforderungen pragmatisch einzuordnen.
+              </div>
             </div>
           </template>
         </Flipper>
       </div>
-      <div class="card card-6 w-1/3">
+      <div class="card card-6 w-1/3 cursor-pointer">
         <Flipper>
           <template #front>
             <div class="card card-6-front size-full bg-contain bg-no-repeat" />
           </template>
           <template #back>
             <div class="card card-6-back size-full bg-contain bg-no-repeat p-6">
-              Der Ansatz «Besser mehr machen, anstatt warten» spricht mich sehr
-              an. Ich gehe Dinge gerne aktiv an, bringe Ideen ein und schätze
-              eine offene Fehlerkultur, in der man aus Erfahrungen lernen und
-              sich stetig verbessern kann. Meine Idee für die interaktive
-              Gestaltung
+              <div class="overflow-y-auto size-full hyphens-auto text-sm">
+                Der Ansatz «Besser mehr machen, anstatt warten» spricht mich
+                sehr an. Ich gehe Dinge gerne aktiv an, bringe Ideen ein und
+                schätze eine offene Fehlerkultur, in der man aus Erfahrungen
+                lernen und sich stetig verbessern kann. Meine Idee für die
+                interaktive Gestaltung
+              </div>
             </div>
           </template>
         </Flipper>
@@ -194,12 +210,8 @@ function toggleTop() {
 }
 .letter {
   background-image: url("~/assets/images/letter.png");
-  height: 80vh;
+  width: 730px;
   aspect-ratio: 1728 / 2472;
-}
-.card {
-  font-size: 12px;
-  line-height: 12px;
 }
 .card-1-front {
   background-image: url("~/assets/images/card-1-front.png");

@@ -15,7 +15,12 @@ export default defineNuxtConfig({
   },
   app: {
     baseURL: '/post/',
-    buildAssetsDir: 'assets/'
+    buildAssetsDir: 'assets/',
+    head: {
+      htmlAttrs: {
+        lang: 'de-ch',
+      },
+    },
   },
   nitro: {
     output: {
