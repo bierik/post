@@ -30,7 +30,7 @@
   </div>
   <dialog
     ref="dialog"
-    class="letter absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 bg-contain outline-0 rounded-2xl"
+    class="letter absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 bg-contain outline-0 rounded-2xl bg-no-repeat"
   >
     <div class="top-row absolute flex inset-x-0">
       <div class="card-1 w-1/3 cursor-pointer">
@@ -209,7 +209,7 @@ function toggleTop() {
 }
 .letter {
   background-image: url("~/assets/images/letter.png");
-  width: 730px;
+  height: 80vh;
   aspect-ratio: 1728 / 2472;
 }
 .card-1-front {
