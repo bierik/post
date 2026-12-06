@@ -209,8 +209,9 @@ function toggleTop() {
 }
 .letter {
   background-image: url("~/assets/images/letter.png");
-  height: 80vh;
-  aspect-ratio: 1728 / 2472;
+  background-size: cover;
+  aspect-ratio: 1049 / 1500;
+  height: min(80vh, calc(100vw * 1500 / 1049));
 }
 .card-1-front {
   background-image: url("~/assets/images/card-1-front.png");
