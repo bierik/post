@@ -26,8 +26,6 @@
       </div>
     </div>
   </div>
-  <button command="show-modal" commandfor="my-dialog">Open dialog</button>
-
   <dialog
     ref="dialog"
     class="letter absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 bg-contain outline-0 rounded-2xl"
@@ -49,13 +47,90 @@
           </template>
         </Flipper>
       </div>
-      <div class="card card-2 bg-amber-300 opacity-50 w-1/3" />
-      <div class="card card-3 bg-amber-300 opacity-50 w-1/3" />
+      <div class="card card-2 w-1/3">
+        <Flipper>
+          <template #front>
+            <div class="card card-2-front size-full bg-contain bg-no-repeat" />
+          </template>
+          <template #back>
+            <div class="card card-2-back size-full bg-contain bg-no-repeat p-6">
+              Ich finde es spannend, dass die Stelle nicht nur die Möglichkeit
+              bietet, mich fachlich weiterzuentwickeln, beispielsweise durch
+              eine passende Weiterbildung, sondern auch Verantwortung zu
+              übernehmen und allenfalls einen Service eigenständig zu betreuen.
+            </div>
+          </template>
+        </Flipper>
+      </div>
+      <div class="card card-3 w-1/3">
+        <Flipper>
+          <template #front>
+            <div class="card card-3-front size-full bg-contain bg-no-repeat" />
+          </template>
+          <template #back>
+            <div class="card card-3-back size-full bg-contain bg-no-repeat p-6">
+              Das Tätigkeitsgebiet ist eines, mit dem ich auch privat
+              regelmässig in Berührung komme und dessen Angebote ich selbst
+              nutze und schätze. Dadurch kann ich mich gut mit der Aufgabe
+              identifizieren. Wie bereits in meinem Motivationsschreiben
+              erwähnt, würde es mich zudem reizen, eigene Ideen und Inputs zur
+              Weiterentwicklung einzubringen.
+            </div>
+          </template>
+        </Flipper>
+      </div>
     </div>
     <div class="bottom-row absolute flex inset-x-0">
-      <div class="card card-4 bg-amber-300 opacity-50 w-1/3" />
-      <div class="card card-5 bg-amber-300 opacity-50 w-1/3" />
-      <div class="card card-6 bg-amber-300 opacity-50 w-1/3" />
+      <div class="card card-4 w-1/3">
+        <Flipper>
+          <template #front>
+            <div class="card card-4-front size-full bg-contain bg-no-repeat" />
+          </template>
+          <template #back>
+            <div class="card card-4-back size-full bg-contain bg-no-repeat p-6">
+              Ich bin von Natur aus ein eher kritischer Mensch und hinterfrage
+              Dinge gerne. Dabei ist es mir wichtig, den eigentlichen
+              Bedürfnissen auf den Grund zu gehen und nicht einfach
+              Anforderungen ungeprüft an das Entwicklerteam weiterzugeben. Ich
+              denke, genau diese Haltung ist für einen Business Analysten
+              wichtig.
+            </div>
+          </template>
+        </Flipper>
+      </div>
+      <div class="card card-5 w-1/3">
+        <Flipper>
+          <template #front>
+            <div class="card card-5-front size-full bg-contain bg-no-repeat" />
+          </template>
+          <template #back>
+            <div class="card card-5-back size-full bg-contain bg-no-repeat p-6">
+              Durch meine bisherigen Tätigkeiten konnte ich sowohl in kleineren
+              als auch in grösseren Unternehmen Erfahrungen sammeln. Ich kenne
+              dadurch die Vorteile eines grossen Unternehmens, bin mir aber auch
+              der Herausforderungen bewusst. Diese unterschiedlichen
+              Perspektiven helfen mir, Zusammenhänge zu erkennen und
+              Anforderungen pragmatisch einzuordnen.
+            </div>
+          </template>
+        </Flipper>
+      </div>
+      <div class="card card-6 w-1/3">
+        <Flipper>
+          <template #front>
+            <div class="card card-6-front size-full bg-contain bg-no-repeat" />
+          </template>
+          <template #back>
+            <div class="card card-6-back size-full bg-contain bg-no-repeat p-6">
+              Der Ansatz «Besser mehr machen, anstatt warten» spricht mich sehr
+              an. Ich gehe Dinge gerne aktiv an, bringe Ideen ein und schätze
+              eine offene Fehlerkultur, in der man aus Erfahrungen lernen und
+              sich stetig verbessern kann. Meine Idee für die interaktive
+              Gestaltung
+            </div>
+          </template>
+        </Flipper>
+      </div>
     </div>
   </dialog>
 </template>
@@ -129,8 +204,37 @@ function toggleTop() {
 .card-1-front {
   background-image: url("~/assets/images/card-1-front.png");
 }
-
 .card-1-back {
   background-image: url("~/assets/images/card-1-back.png");
+}
+.card-2-front {
+  background-image: url("~/assets/images/card-2-front.png");
+}
+.card-2-back {
+  background-image: url("~/assets/images/card-2-back.png");
+}
+.card-3-front {
+  background-image: url("~/assets/images/card-3-front.png");
+}
+.card-3-back {
+  background-image: url("~/assets/images/card-3-back.png");
+}
+.card-4-front {
+  background-image: url("~/assets/images/card-4-front.png");
+}
+.card-4-back {
+  background-image: url("~/assets/images/card-4-back.png");
+}
+.card-5-front {
+  background-image: url("~/assets/images/card-5-front.png");
+}
+.card-5-back {
+  background-image: url("~/assets/images/card-5-back.png");
+}
+.card-6-front {
+  background-image: url("~/assets/images/card-6-front.png");
+}
+.card-6-back {
+  background-image: url("~/assets/images/card-6-back.png");
 }
 </style>
