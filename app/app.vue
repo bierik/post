@@ -140,8 +140,7 @@
                 Der Ansatz «Besser mehr machen, anstatt warten» spricht mich
                 sehr an. Ich gehe Dinge gerne aktiv an, bringe Ideen ein und
                 schätze eine offene Fehlerkultur, in der man aus Erfahrungen
-                lernen und sich stetig verbessern kann. Meine Idee für die
-                interaktive Gestaltung
+                lernen und sich stetig verbessern kann.
               </div>
             </div>
           </template>
